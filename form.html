@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DML Company Feedback</title>
+  </head>
+  <body>
+    
+    <header>
+      <h1>DML Feedback  Form</h1>
+      <p>
+        Thank you for staying with us. Please provide feedback on your recent
+        visit to the company.
+      </p>
+    </header>
+    <main>
+      <form method="POST" action="https://hotel-feedback.freecodecamp.org">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="full-name">Name (required):</label>
+          <input type="text" id="full-name" name="name" placeholder="e.g John Mark" required><br><br>
+        
+
+            <label for="email">Email(required):</label>
+            <input type="email" id="email" name="email" placeholder="dml@gmail.com" size="30" required><br><br>
+
+            <label for="age">Age(optional):</label>
+            <input type="number" id="age" name="age" placeholder="e.g 5" min="5" max="100"><br><br>
+
+            <label for="country">Country(optional):</label>
+            <input type="text" id="country" name="country" placeholder="e.g United Kingdom">
+        </fieldset><br><br>
+        <button type="submit">Submit
+</form>
+</main>
+</body>
+</html>

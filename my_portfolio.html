@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dominic Musesi | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(-45deg, #0f172a, #1e293b, #0b1220, #111827);
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+      color: white;
+      line-height: 1.6;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      animation: fadeDown 1s ease-out;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: #60a5fa;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+      transform: scale(1.1);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      backdrop-filter: blur(10px);
+      animation: fadeUp 1s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #93c5fd;
+    }
+
+    article {
+      margin-top: 15px;
+      padding: 15px;
+      border-left: 3px solid #3b82f6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: rgba(0,0,0,0.4);
+      margin-top: 40px;
+    }
+
+    a {
+      color: #60a5fa;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Dominic Musesi</h1>
+    <p>Mindset • Discipline • Growth</p>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#life">Life</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am Dominic Musesi. Open-minded, disciplined, and focused on learning, growth, and building a better future.
+      </p>
+    </section>
+
+    <section id="life">
+      <h2>My Life</h2>
+
+      <article>
+        <h3>Daily Discipline</h3>
+        <p>
+          My life is built on discipline. I wake up early, train my mind, and stay focused on growth. This world is not for the weak — I stay fully prepared at all times.
+        </p>
+      </article>
+
+      <article>
+        <h3>Growth Routine</h3>
+        <p>
+          I meditate, exercise, and constantly work on improving myself. Every day is an opportunity to become better than yesterday.
+        </p>
+      </article>
+
+      <article>
+        <h3>Future Vision</h3>
+        <p>
+          I aim for financial freedom, independence, and a life built on skills, not dependency.
+        </p>
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <address>
+    <h2>Contact</h2>
+    <p>Phone: 0717180746</p>
+    <p>Email: dominicmusesi3@gmail.com</p>
+    </address>
+  </footer>
+
+</body>
+</html>
